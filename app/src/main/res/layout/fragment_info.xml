@@ -1,0 +1,26 @@
+<!-- Archivo: res/layout/fragment_info.xml -->
+<!-- Contenedor principal para la sección de Info -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".ui.InfoFragment">
+
+    <!-- Pestañas de navegación para las sub-secciones -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/infoTabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:tabMode="fixed"
+        app:tabGravity="fill" />
+
+    <!-- ViewPager para el contenido deslizable -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/infoViewPager"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

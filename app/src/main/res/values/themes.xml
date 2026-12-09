@@ -1,0 +1,15 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->    <style name="Base.Theme.PawMedix" parent="Theme.Material3.DayNight.NoActionBar">
+    <!-- Customize your light theme here. -->
+    <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+</style>
+
+    <style name="Theme.PawMedix" parent="Base.Theme.PawMedix" />
+
+    <!-- ===================== ESTILO AÑADIDO ===================== -->
+    <!-- Tema para las Activities que usan nuestra propia Toolbar en lugar de la ActionBar por defecto.
+         Hereda del tema principal para mantener la coherencia. -->
+    <style name="Theme.PawMedix.NoActionBar" parent="Theme.PawMedix" />
+    <!-- ======================================================== -->
+
+</resources>

@@ -1,0 +1,44 @@
+<!-- Archivo: res/layout/dialog_upload_details.xml -->
+<!-- VERSIÓN FINAL CON IDs CORREGIDOS -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- 1. Selección de Mascota -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/dialogPetSpinnerLayout"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Asignar a la mascota">
+
+        <!-- ID CORREGIDO AQUÍ -->
+        <AutoCompleteTextView
+            android:id="@+id/dialogPetAutoComplete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <!-- 2. Selección de Tipo de Documento -->
+    <com.google.android.material.textfield.TextInputLayout
+        android:id="@+id/dialogDocTypeSpinnerLayout"
+        style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:hint="Tipo de Documento">
+
+        <!-- ID CORREGIDO AQUÍ -->
+        <AutoCompleteTextView
+            android:id="@+id/dialogDocTypeAutoComplete"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:inputType="none" />
+
+    </com.google.android.material.textfield.TextInputLayout>
+
+</LinearLayout>

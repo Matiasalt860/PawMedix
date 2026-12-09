@@ -1,0 +1,47 @@
+<!-- en res/layout/item_vaccine.xml -->
+<LinearLayout    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="center_vertical"
+    android:paddingVertical="8dp">
+
+    <TextView
+        android:id="@+id/vaccineNameTextView"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:textAppearance="?attr/textAppearanceBody1"
+        android:textStyle="bold"
+        tools:text="Nombre de la Vacuna" />
+
+    <TextView
+        android:id="@+id/vaccineDateTextView"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:textAppearance="?attr/textAppearanceBody2"
+        tools:text="01/01/2024" />
+
+    <ImageButton
+        android:id="@+id/editVaccineButton"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/edit_vaccine_description"
+        android:src="@drawable/edit"
+        app:tint="#FFFFFF" />
+
+    <!-- CORRECCIÓN: Se usa el nombre correcto del ícono de eliminar -->
+    <ImageButton
+        android:id="@+id/deleteVaccineButton"
+        android:layout_width="48dp"
+        android:layout_height="48dp"
+        android:layout_marginStart="8dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:contentDescription="@string/delete_vaccine_description"
+        android:src="@drawable/trash_2"
+        app:tint="?attr/colorError" />
+</LinearLayout>

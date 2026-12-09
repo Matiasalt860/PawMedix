@@ -1,0 +1,44 @@
+<!-- Archivo: res/layout/drawer_header.xml -->
+<!-- VERSIÓN FINAL, SIMPLE Y SIN EL BOTÓN -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="?attr/colorPrimaryVariant"
+    android:gravity="center_vertical"
+    android:orientation="vertical"
+    android:padding="32dp"
+    android:theme="@style/ThemeOverlay.AppCompat.Dark">
+
+    <!-- Imagen de perfil -->
+    <ImageView
+        android:id="@+id/headerProfileImage"
+        android:layout_width="64dp"
+        android:layout_height="64dp"
+        android:layout_gravity="center_horizontal"
+        android:contentDescription="Imagen de perfil del usuario"
+        android:scaleType="centerCrop"
+        app:srcCompat="@drawable/outline_account_circle_24" />
+
+    <!-- Nombre de Usuario -->
+    <TextView
+        android:id="@+id/headerUserName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="8dp"
+        android:text="Nombre de Usuario"
+        android:textAlignment="center"
+        android:textAppearance="@style/TextAppearance.AppCompat.Body1" />
+
+    <!-- Email de Usuario -->
+    <TextView
+        android:id="@+id/headerUserEmail"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="usuario@email.com"
+        android:textAlignment="center" />
+
+    <!-- EL BOTÓN "RESERVAR HORA" HA SIDO ELIMINADO DE AQUÍ -->
+
+</LinearLayout>

@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">PawMedix</string>
+    <string name="add_new_pet">Añadir nueva mascota</string>
+    <string name="edit_vaccine_description">Editar vacuna</string>
+    <string name="delete_vaccine_description">Eliminar vacuna</string>
+    <string name="visit_reason_label">Motivo: %1$s</string>
+    <string name="visit_diagnosis_label">Diagnóstico: %1$s</string>
+    <string name="drawer_open">Abrir menú de navegación</string>
+    <string name="drawer_close">Cerrar menú de navegación</string>
+
+</resources>

@@ -1,0 +1,15 @@
+<!-- Archivo: res/menu/bottom_nav_menu.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_info"
+        android:icon="@drawable/outline_info_24"
+        android:title="Info" />
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@drawable/outline_home_24"
+        android:title="Inicio" />
+    <item
+        android:id="@+id/nav_contact"
+        android:icon="@drawable/outline_mail_24"
+        android:title="Contacto" />
+</menu>

@@ -1,0 +1,63 @@
+<!-- Archivo: res/layout/item_document.xml -->
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardElevation="4dp"
+    app:cardCornerRadius="12dp">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/iconDocument"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:src="@drawable/outline_docs_24"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <TextView
+            android:id="@+id/fileNameTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:textAppearance="?attr/textAppearanceTitleMedium"
+            android:textStyle="bold"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toEndOf="@id/iconDocument"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:text="Resultados_Sangre_Abril.pdf" />
+
+        <TextView
+            android:id="@+id/petNameAndTypeTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textAppearance="?attr/textAppearanceBodyMedium"
+            app:layout_constraintTop_toBottomOf="@id/fileNameTextView"
+            app:layout_constraintStart_toStartOf="@id/fileNameTextView"
+            app:layout_constraintEnd_toEndOf="@id/fileNameTextView"
+            tools:text="Para: Firulais - Laboratorio" />
+
+        <TextView
+            android:id="@+id/uploadDateTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:textAppearance="?attr/textAppearanceBodySmall"
+            android:textColor="?android:attr/textColorSecondary"
+            app:layout_constraintTop_toBottomOf="@id/petNameAndTypeTextView"
+            app:layout_constraintStart_toStartOf="@id/fileNameTextView"
+            app:layout_constraintEnd_toEndOf="@id/fileNameTextView"
+            tools:text="Subido el: 17/05/2024" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</com.google.android.material.card.MaterialCardView>

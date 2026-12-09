@@ -1,0 +1,28 @@
+<!-- Archivo: res/layout/fragment_support.xml -->
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Soporte y Desarrollo"
+            android:textAppearance="?attr/textAppearanceHeadline5"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:textAlignment="center"
+            android:lineSpacingMultiplier="1.2"
+            android:text="Desarrollado por Matías. Para soporte técnico o consultas sobre la aplicación, no dudes en contactar a través de correo electrónico." />
+    </LinearLayout>
+</ScrollView>

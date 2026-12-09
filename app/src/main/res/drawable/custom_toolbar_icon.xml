@@ -1,0 +1,8 @@
+<!-- Archivo: res/drawable/custom_toolbar_icon.xml -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:drawable="@drawable/pets_armony2"
+        android:width="5dp"
+        android:height="3dp"
+        android:gravity="center" />
+</layer-list>

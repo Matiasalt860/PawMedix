@@ -1,0 +1,26 @@
+<!-- Archivo: res/menu/main_menu.xml -->
+<!-- VERSIÓN RESTAURADA, CON EL BOTÓN DONDE DEBE ESTAR -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <group android:checkableBehavior="single">
+
+        <!-- ===== EL BOTÓN VUELVE A ESTAR AQUÍ ===== -->
+        <item
+            android:id="@+id/action_reserve_appointment"
+            android:icon="@drawable/outline_calendar_month_24"
+            android:title="Reservar Hora" />
+        <!-- ======================================= -->
+
+        <item
+            android:id="@+id/action_profile"
+            android:icon="@drawable/outline_account_circle_24"
+            android:title="Mi Perfil" />
+
+        <item
+            android:id="@+id/action_documents"
+            android:icon="@drawable/outline_edit_document_24"
+            android:title="Documentos" />
+
+    </group>
+
+</menu>
